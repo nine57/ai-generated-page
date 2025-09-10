@@ -1,0 +1,70 @@
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+.history/
+
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+.coverage*
+htmlcov/
+.tox/
+
+# Django local settings / DB
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+backend/media/
+backend/staticfiles/
+
+# ---- Environment files ----
+.env
+*.env
+.env.*
+backend/.env
+frontend/.env
+frontend/.env.*
+
+# ---- Node / React ----
+node_modules/
+*.tsbuildinfo
+.eslintcache
+.cache/
+frontend/build/
+coverage/
+frontend/coverage/
+
+# Package manager debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.pnp/
+.pnp.js
+
+# ---- Logs ----
+*.log
+logs/
+
+
